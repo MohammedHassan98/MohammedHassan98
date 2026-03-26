@@ -2,13 +2,9 @@
 
 ### A Senior Software Engineer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=MohammedHassan98&label=Profile views&color=0e75b6&style=flat" alt="MohammedHassan98" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=MohammedHassan98" alt="MohammedHassan98" /></a> </p>
-
 <p align="left"> <a href="https://twitter.com/MHH141998" target="blank"><img src="https://img.shields.io/twitter/follow/MHH141998?logo=twitter&style=for-the-badge" alt="MHH141998" /></a> </p>
 
-- 🔭 I'm currently working on **Software Engineer**
+- 🔭 I'm currently working on **Vodafone Egypt**
 
 - 🌱 I'm currently learning **Microservices, Distributed Systems, System Design, GraphQL, Go, And Product Management**
 
